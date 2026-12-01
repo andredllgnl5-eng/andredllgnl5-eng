@@ -84,7 +84,7 @@ Produto que criei e vendo pela Dlinger: empresas do Brasil inteiro, separadas po
 
 ### 🌐 dlinger.com.br + aplicativo de atendimento
 Site da Dlinger criado do zero, com orçamento em etapas, área do cliente com protocolos e chat de suporte guiado, atendido por um aplicativo próprio para Windows no estilo WhatsApp.
-`JavaScript` `MySQL`
+`PHP` `JavaScript` `SQL Server`
 
 ### 🔄 Dlinger Converter
 Aplicativo para Windows com instalador próprio, atualizações automáticas e distribuição oficial de releases.
