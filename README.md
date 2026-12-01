@@ -4,7 +4,7 @@
 
 # Olá, eu sou o André Dallagnol 👋
 
-**Desenvolvedor Full Stack · Engenharia de Software · Criador da Dlinger**
+**Fundador da Dlinger · Desenvolvedor Full Stack · Engenharia de Software**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-André%20Dallagnol-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9-rodrigues-dallagnol-339789213/)
 [![Site](https://img.shields.io/badge/Site-dlinger.com.br-E11D48?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dlinger.com.br)
@@ -15,7 +15,7 @@
 
 ## 💻 Sobre mim
 
-Sou desenvolvedor full stack com foco em Engenharia de Software. Trabalho como desenvolvedor full stack na **Industrias Tosi** e sou criador da **[Dlinger Serviço Digital](https://dlinger.com.br)**, onde desenvolvo e vendo sistemas, aplicativos, sites e servidores de jogos sob medida.
+Sou desenvolvedor full stack com foco em Engenharia de Software e fundador da **[Dlinger Serviço Digital](https://dlinger.com.br)**, onde desenvolvo e vendo sistemas, aplicativos, sites e servidores de jogos sob medida para empresas e pessoas. Um dos meus maiores clientes é a **Industrias Tosi**, para quem presto serviços de desenvolvimento full stack.
 
 Gosto de construir o projeto inteiro: entender o processo do cliente, modelar o banco de dados, criar a API, desenhar a interface, publicar em produção e dar suporte depois da entrega. Já são **mais de 25 projetos**, de ERPs e CRMs a aplicativos para Windows, apps mobile e servidores de jogos.
 
@@ -124,6 +124,6 @@ Ferramentas de automação e macros em Python para tarefas repetitivas no comput
 
 ## 📫 Vamos conversar
 
-Projetos sob medida e oportunidades como desenvolvedor full stack (híbrido ou remoto):
+**Qualquer empresa ou pessoa que precise de um sistema, aplicativo ou site pode entrar em contato.** O orçamento é gratuito. Também estou aberto a oportunidades como desenvolvedor full stack (híbrido ou remoto).
 
 **[dlinger.com.br](https://dlinger.com.br)** · **[LinkedIn](https://www.linkedin.com/in/andr%C3%A9-rodrigues-dallagnol-339789213/)**
